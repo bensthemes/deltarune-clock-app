@@ -1,0 +1,115 @@
+:root {
+    --bg-color: rgb(235, 231, 216);
+    --text-color: rgb(53, 52, 50);
+}
+
+.dark {
+    --bg-color:black;
+    --text-color: white;
+}
+
+@font-face {
+    font-family: 'Determination Mono';
+    src: url('DeterminationMonoWebRegular-Z5oq.ttf') format('truetype');
+    font-weight: lighter;
+    font-style: normal; 
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Determination Mono', monospace;
+    font-weight: 100;
+    app-region: drag;
+    overflow-y: hidden;
+    transition: all 0.4s ease;
+}
+
+.app {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 0.45rem;
+}
+
+.info {
+    height: 173px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    padding-top: 0;
+}
+
+#time {
+    margin: 0;
+    line-height: 75pt;
+    font-size: 75pt;
+    app-region: no-drag;
+    user-select: none;
+}
+
+#date {
+    margin: 0;
+    font-size: 22pt;
+    text-transform: uppercase;
+}
+
+.character {
+    width: 180px;
+    height: 147px;
+    margin-right: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    padding: 0.7rem;
+}
+
+#chara {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    margin-left: auto;
+    margin-right: auto;
+    image-rendering: pixelated;
+    app-region: no-drag;
+    transition: all 1s ease;
+}
+
+.button-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+
+}
+
+button {
+    app-region: no-drag;
+    border: var(--text-color) 1px solid;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    font-size: 18px;
+    transition: all 0.4s ease;
+    border-radius: 20%;
+    margin: 0;
+}
+
+
+button:hover {
+    cursor: pointer;
+}
+
+#theme-switch span:last-child {
+    display: none;
+}
+
+.dark #theme-switch span:first-child {
+    display: none;
+}
+
+.dark #theme-switch span:last-child {
+    display: block;
+}

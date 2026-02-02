@@ -1,0 +1,28 @@
+{
+  "name": "deltarune-clock-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [],
+  "build": {
+    "appId": "com.deltaruneclock",
+    "productName": "Deltarune Clock Widget",
+    "files": [
+      "**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "icon": "/Chapter1"
+  },
+  "author": "ben",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^40.1.0",
+    "electron-builder": "^26.7.0"
+  }
+}
